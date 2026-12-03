@@ -15,8 +15,8 @@ export const viewport = { width: "device-width", initialScale: 1, maximumScale: 
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable}`}>
-      <body>
+    <html lang="en" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <StoreProvider>
           <div className="app">
             <main className="screen">{children}</main>
