@@ -8,9 +8,8 @@ import ProductCard from "@/components/ProductCard";
 import { products } from "@/lib/data";
 
 const slides = [
-  { img: "/mirrors/m6.jpg", eyebrow: "The Grand Collection", title: "Reflect\nTimeless Elegance", cat: "Standing" },
-  { img: "/mirrors/m20.jpg", eyebrow: "Atelier Wall Series", title: "Art That\nReflects You", cat: "Wall" },
-  { img: "/mirrors/m15.jpg", eyebrow: "Limited Edition", title: "Gilded\nMasterpieces", cat: "Standing" },
+  { img: "/banners/living-room-gold-mirror.jpg", pos: "72% 45%", eyebrow: "The Residence Collection", title: "Reflect\nTimeless Elegance", cat: "Wall" },
+  { img: "/banners/ornate-gold-mirror.jpg", pos: "50% 30%", eyebrow: "Gilded Heritage Series", title: "Gilded\nMasterpieces", cat: "Standing" },
 ];
 
 export default function Home() {
@@ -40,7 +39,7 @@ export default function Home() {
       <section className="hero" aria-roledescription="carousel">
         {slides.map((s, k) => (
           <div key={k} className={`hero-slide ${k === i ? "on" : ""}`} aria-hidden={k !== i}>
-            <Image src={s.img} alt="" fill priority={k === 0} sizes="480px" />
+            <Image src={s.img} alt="" fill priority={k === 0} sizes="100vw" quality={85} style={{ objectPosition: s.pos }} />
           </div>
         ))}
         <div className="hero-copy">
